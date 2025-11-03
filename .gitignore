@@ -1,0 +1,68 @@
+# Build results
+bin/
+obj/
+
+# Visual Studio files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code settings (optional)
+.vscode/
+
+# Rider / IntelliJ IDEA
+.idea/
+*.ipr
+*.iws
+
+# Test results
+TestResults/
+*.coverage
+*.coveragexml
+
+# NuGet
+*.nupkg
+# The 'packages' folder can be restored; uncomment if present in your workflow
+# packages/
+.nuget/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Resharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+# NCrunch
+*.ncrunch*
+_NCrunch_*/
+
+# Backup & intermediate
+*.orig
+*.rej
+*.tmp
+~$*
+
+# Others
+*.ilk
+*.obj
+*.pdb
+*.ipch
+*.opendb
+*.VC.db
+
+# Rider / JetBrains caches
+/.idea/.idea.*
+
+# DotCover
+*.dotCover
+
