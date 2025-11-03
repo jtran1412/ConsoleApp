@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Collections.Generic;
 
 public class AddFunction
 {
@@ -35,16 +36,38 @@ public class GreetUserFunction
     }
 }
 
+public class ToDoListFunction
+{
+    public static void ToDoList()
+    {
+        var tasks = new List<string>();
+
+        while (true)
+        {
+            Console.Clear();
+            Console.WriteLine("Your To-Do List:");
+            for (int i = 0; i < tasks.Count; i++)
+                Console.WriteLine($"{i + 1}. {tasks[i]}");
+
+            Console.Write("Enter a new task (or leave empty to stop): ");
+            string task = Console.ReadLine();
+            if (string.IsNullOrWhiteSpace(task)) break;
+
+            tasks.Add(task);
+        }
+    }
+}
+
 public class Program
 {
     public static void Main()
     {
-        Console.WriteLine("Choose a function to run:");
+        Console.WriteLine("Enter a number to choose a function:");
         Console.WriteLine("1 - Add two numbers");
         Console.WriteLine("2 - Display numbers up to N");
         Console.WriteLine("3 - Greet user");
-        Console.Write("Enter choice (1/2/3): ");
-        
+        Console.WriteLine("4 - To-Do List");
+
         string choice = Console.ReadLine();
 
         switch (choice)
@@ -57,6 +80,9 @@ public class Program
                 break;
             case "3":
                 GreetUserFunction.GreetUser();
+                break;
+            case "4":
+                ToDoListFunction.ToDoList();
                 break;
             default:
                 Console.WriteLine("Invalid choice");
